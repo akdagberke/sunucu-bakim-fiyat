@@ -1,0 +1,5 @@
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+app_son_yedek.py
